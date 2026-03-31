@@ -247,6 +247,7 @@ export function PortfolioProvider({ children }: { children: ReactNode }) {
   );
 }
 
+// eslint-disable-next-line react-refresh/only-export-components
 export function usePortfolio() {
   const ctx = useContext(PortfolioContext);
   if (!ctx) throw new Error('usePortfolio must be used within PortfolioProvider');
